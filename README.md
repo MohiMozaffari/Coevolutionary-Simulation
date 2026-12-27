@@ -30,7 +30,7 @@ The model explores the interplay between node and link states within complex net
     ```
 3. Install the required packages:
     ```bash
-    pip install numpy matplotlib numba
+    pip install -r ../requirements.txt
     ```
 4. Run the Python version of the model:
     ```bash
@@ -53,3 +53,7 @@ The model explores the interplay between node and link states within complex net
     ```bash
     ./coevolutionary_model
     ```
+
+## License
+
+Released under the [MIT License](LICENSE).
