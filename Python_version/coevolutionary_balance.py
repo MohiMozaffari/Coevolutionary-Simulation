@@ -2,6 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import random
 import math
+import os
 from numba import njit
 
 
@@ -186,5 +187,6 @@ if __name__ == "__main__":
     axs[1].set_title('The energy of network per number of triplets')
 
 
+    os.makedirs('Coevolutionary', exist_ok=True)
     plt.savefig(f'Coevolutionary/Coev_{N}_ensemble_{ens}.png', dpi=300)
     plt.close()

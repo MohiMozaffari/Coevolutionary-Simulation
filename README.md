@@ -1,7 +1,7 @@
 # Coevolutionary Simulation
 
 This repository contains the implementation of coevolutionary algorithms in both C++ and Python based on the model from 
-["Coevolution of Node and Link States in Networks"](https://doi.org/10.1103/PhysRevE.103.052302).
+["Heider and coevolutionary balance: From discrete to continuous phase transition"](https://doi.org/10.1103/PhysRevE.103.052302).
 The model explores the interplay between node and link states within complex networks.
 
 ## Contents
@@ -15,6 +15,7 @@ The model explores the interplay between node and link states within complex net
   - numpy
   - matplotlib
   - numba
+  - pandas (for `plot.py`)
 
 
 ## Usage
@@ -25,7 +26,7 @@ The model explores the interplay between node and link states within complex net
     ```
 2. Navigate to the Python version:
     ```bash
-    cd Python_version
+    cd Coevolutionary-Simulation/Python_version
     ```
 3. Install the required packages:
     ```bash
@@ -33,7 +34,7 @@ The model explores the interplay between node and link states within complex net
     ```
 4. Run the Python version of the model:
     ```bash
-    python main.py
+    python coevolutionary_balance.py
     ```
 ### C++ Version
 1. Clone the repository:
@@ -42,7 +43,7 @@ The model explores the interplay between node and link states within complex net
     ```
 2. Navigate to the C++ version:
     ```bash
-    cd CPP_version
+    cd Coevolutionary-Simulation/CPP_version
     ```
 3. Compile the C++ code:
     ```bash
